@@ -1,5 +1,13 @@
 [
   {
+    "titel": "Focus Radio — 25 september",
+    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 25 september, gemaakt met NotebookLM.",
+    "datum": "2026-09-25T06:45:04+10:00",
+    "bestand": "episodes/focus-radio-2026-09-25.m4a",
+    "duur_sec": 1348,
+    "bron": "focus-radio"
+  },
+  {
     "titel": "Focus Radio — 24 september",
     "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 24 september, gemaakt met NotebookLM.",
     "datum": "2026-09-24T06:45:02+10:00",
@@ -102,13 +110,5 @@
     "bestand": "episodes/literatuur-2026-09-18-formatief-handelen-nieuw-zeeland.m4a",
     "duur_sec": 1077,
     "bron": "literatuur"
-  },
-  {
-    "titel": "Focus Radio — 18 september",
-    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 18 september, gemaakt met NotebookLM.",
-    "datum": "2026-09-18T06:45:00+10:00",
-    "bestand": "episodes/focus-radio-2026-09-18.m4a",
-    "duur_sec": 1856,
-    "bron": "focus-radio"
   }
 ]
