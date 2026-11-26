@@ -25,8 +25,8 @@
     "color": "#16A34A"
   },
   {
-    "name": "Unfixed",
-    "url": "https://www.meltsintoair.org/unfixedpodcast?format=rss",
+    "name": "Azadeh and Guy on AI",
+    "url": "https://api.substack.com/feed/podcast/5050135.rss",
     "color": "#DB2777"
   }
 ]
