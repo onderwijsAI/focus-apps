@@ -1,257 +1,17 @@
 [
   {
-    "titel": "Focus Radio — 25 september",
-    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 25 september, gemaakt met NotebookLM.",
-    "datum": "2026-09-25T06:45:04+10:00",
-    "bestand": "episodes/focus-radio-2026-09-25.m4a",
-    "duur_sec": 1348,
+    "titel": "Focus Radio — 30 november",
+    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 30 november, gemaakt met NotebookLM.",
+    "datum": "2026-11-30T14:02:28+11:00",
+    "bestand": "episodes/focus-radio-2026-11-30.m4a",
+    "duur_sec": 1238,
     "bron": "focus-radio"
   },
   {
-    "titel": "Focus Radio — 24 september",
-    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 24 september, gemaakt met NotebookLM.",
-    "datum": "2026-09-24T06:45:02+10:00",
-    "bestand": "episodes/focus-radio-2026-09-24.m4a",
-    "duur_sec": 1104,
-    "bron": "focus-radio"
-  },
-  {
-    "titel": "Focus Radio — 23 september",
-    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 23 september, gemaakt met NotebookLM.",
-    "datum": "2026-09-23T06:45:06+10:00",
-    "bestand": "episodes/focus-radio-2026-09-23.m4a",
-    "duur_sec": 1223,
-    "bron": "focus-radio"
-  },
-  {
-    "titel": "Focus Radio — 22 september",
-    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 22 september, gemaakt met NotebookLM.",
-    "datum": "2026-09-22T06:45:05+10:00",
-    "bestand": "episodes/focus-radio-2026-09-22.m4a",
-    "duur_sec": 1310,
-    "bron": "focus-radio"
-  },
-  {
-    "titel": "Bitcoin Alpha — Box 3 gaat terug naar de tekentafel",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, September 21, 2026 12:30:24 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Box 3 gaat terug naar de tekentafel\r\n\r\n▶ Beluister dit artikel online Bijdrage van Erik Op Prinsjesdag liet het kabinet weten dat er geen keu",
-    "datum": "2026-09-21T20:30:34+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-21-c44c53.mp3",
-    "duur_sec": 1175,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Box 3 gaat terug naar de tekentafel — bespreking",
-    "beschrijving": "AI-gesprek over de editie 'Box 3 gaat terug naar de tekentafel'.",
-    "datum": "2026-09-21T20:30:34+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-21-c44c53-bespreking.m4a",
-    "duur_sec": 1435,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — De handrem mag eraf",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, September 21, 2026 9:51:21 AM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: De handrem mag eraf\r\n\r\nVannacht had bitcoin voor het eerst sinds november 2025 een weekslot boven het 50-weekse gemiddelde. Wat betekent di",
-    "datum": "2026-09-21T17:51:28+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-21-a0fc91.mp3",
-    "duur_sec": 352,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — De handrem mag eraf — bespreking",
-    "beschrijving": "AI-gesprek over de editie 'De handrem mag eraf'.",
-    "datum": "2026-09-21T17:51:28+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-21-a0fc91-bespreking.m4a",
-    "duur_sec": 1245,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Focus Radio — 21 september",
-    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 21 september, gemaakt met NotebookLM.",
-    "datum": "2026-09-21T06:45:04+10:00",
-    "bestand": "episodes/focus-radio-2026-09-21.m4a",
-    "duur_sec": 644,
-    "bron": "focus-radio"
-  },
-  {
-    "titel": "Focus Radio — 20 september",
-    "beschrijving": "Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 20 september, gemaakt met NotebookLM.",
-    "datum": "2026-09-20T06:45:27+10:00",
-    "bestand": "episodes/focus-radio-2026-09-20.m4a",
-    "duur_sec": 1645,
-    "bron": "focus-radio"
-  },
-  {
-    "titel": "Bitcoin Alpha — Waarom $60.000 een logische bodemzone is",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, September 18, 2026 2:32:26 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Waarom $60.000 een logische bodemzone is\r\n\r\nDeze week verdwenen twee onzekerheden. De beslissing over de Clarity-wet en de rente lijken op ",
-    "datum": "2026-09-18T22:32:37+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-18-5b6905.mp3",
-    "duur_sec": 1278,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Waarom $60.000 een logische bodemzone is — bespreking",
-    "beschrijving": "AI-gesprek over de editie 'Waarom $60.000 een logische bodemzone is'.",
-    "datum": "2026-09-18T22:32:37+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-18-5b6905-bespreking.m4a",
-    "duur_sec": 1320,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Literatuur · Leereffect van generatieve AI (Contractor, 2026)",
-    "beschrijving": "In een gerandomiseerd experiment schreven studenten onder toezicht een analytisch essay over een onbekend onderwerp, met of zonder toegang tot generatieve AI, en maakten daarna zonder hulp toetsen, meteen en een week later. Toegang tot AI verhoogde de toetsscore met 0,27 standaarddeviatie en die winst stond er een week later nog, terwijl de kwaliteit van de essays tijdens het gebruik nauwelijks veranderde (Contractor, Z., & Reyes, G. (2026). Experimental evidence on the learning impact of generative AI. arXiv. https://arxiv.org/abs/2607.08849).",
-    "datum": "2026-09-18T11:14:32+10:00",
-    "bestand": "episodes/literatuur-2026-09-18-leereffect-generatieve-ai.m4a",
-    "duur_sec": 1120,
-    "bron": "literatuur"
-  },
-  {
-    "titel": "Literatuur · Informeel formatief handelen in Nieuw-Zeeland (Pearce, 2026)",
-    "beschrijving": "Een etnografische casestudie bij drie ervaren leerkrachten op basisscholen in Auckland laat zien dat zij informeel formatief handelen breed inzetten, voor het bijsturen van hun instructie en voor het welzijn van leerlingen. De druk om leren te meten en te kwantificeren knijpt die praktijk af, en dat levert spanning op zodra externe eisen botsen met wat de leerkrachten zelf goed onderwijs vinden (Pearce, T. C. (2026). A productive struggle: The enactment of informal formative assessment in New Zealand primary school classrooms [Proefschrift, University of Auckland]. https://researchspace.auckland.ac.nz/server/api/core/bitstreams/ba0b99f3-14f0-4650-894f-31cc04420f27/content).",
-    "datum": "2026-09-18T11:14:31+10:00",
-    "bestand": "episodes/literatuur-2026-09-18-formatief-handelen-nieuw-zeeland.m4a",
-    "duur_sec": 1077,
-    "bron": "literatuur"
-  },
-  {
-    "titel": "Bitcoin Alpha — Basisscenario: een nieuwe bullmarkt",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, September 25, 2026 2:10:38 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Basisscenario: een nieuwe bullmarkt\r\n\r\nDe koers van bitcoin steeg deze week tot boven de 87.000 dollar. Ons nieuwe basisscenario is dat we ",
-    "datum": "2026-09-25T22:10:53+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-25-8a605b.mp3",
-    "duur_sec": 1056,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Géén bitcoin wordt carrièrerisico",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, September 28, 2026 12:30:59 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Géén bitcoin wordt carrièrerisico\r\n\r\nSteeds meer grote beleggers zien bitcoin als vaste portefeuillepositie. Niet kopen wordt langzaam een ca",
-    "datum": "2026-09-28T20:31:10+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-09-28-3bcac1.mp3",
-    "duur_sec": 1241,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Een prima maandslot boven 83k",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, October 2, 2026 12:04:42 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Een prima maandslot boven 83k\r\n\r\nBitcoin sloot de week én de maand boven de 83.000 dollar. Twee extra bewijsstukken voor een nieuwe bullmarkt",
-    "datum": "2026-10-02T20:04:52+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-02-cca4f6.m4a",
-    "duur_sec": 5,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Belasting op de verpakking",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, October 5, 2026 12:30:40 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Belasting op de verpakking\r\n\r\nBitcoin zelf bezitten of via een beursproduct? In het laatste Box 3-plan maakt dat een groot verschil. Een fiscale",
-    "datum": "2026-10-05T21:30:51+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-05-529c39.mp3",
-    "duur_sec": 1280,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — All-time highs én onrust bij aandelen",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, October 9, 2026 3:16:07 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: All-time highs én onrust bij aandelen\r\n\r\nDe koers van bitcoin daalde de afgelopen dagen met 8% naar iets boven de 80.000 dollar. Tot nu toe ee",
-    "datum": "2026-10-10T00:16:19+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-10-2556b4.mp3",
-    "duur_sec": 1159,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — 10/10: Een jaar na Rektober",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, October 12, 2026 12:15:38 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: 10/10: Een jaar na Rektober\r\n\r\n10/10. De datum waarop een scherpe crash plaatsvond op de cryptomarkt werd een blijvend begrip. Maar intussen li",
-    "datum": "2026-10-12T21:15:50+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-12-b9969b.m4a",
-    "duur_sec": 5,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Een onzichtbare correctie",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, October 16, 2026 2:22:34 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Een onzichtbare correctie\r\n\r\nDe koers van bitcoin ligt voor de vierde week zo rond de 81.000 dollar, terwijl veel aandelen een serieuze corre",
-    "datum": "2026-10-16T23:22:46+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-16-08d353.m4a",
-    "duur_sec": 4,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — ‘Je eigen bank’ verdient soms een audit",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, October 19, 2026 12:00:38 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: ‘Je eigen bank’ verdient soms een audit\r\n\r\nLedgers uitgerust met spionagechips maken opnieuw duidelijk dat ook hardware wallets risico's kennen",
-    "datum": "2026-10-19T21:00:53+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-19-a3b0de.m4a",
-    "duur_sec": 5,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Bitcoin naar 40.000 dollar in november?",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, October 23, 2026 1:10:00 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Bitcoin naar 40.000 dollar in november?\r\n\r\nHet is net een zaagtand: omhoog en omlaag. In eerste instantie positief dat de koers weinig corrig",
-    "datum": "2026-10-23T22:10:10+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-23-4f5590.m4a",
-    "duur_sec": 6,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Ons internet is stuk",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, October 26, 2026 12:30:48 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Ons internet is stuk\r\n\r\nHet internet ligt onder vuur. AI-agents vinden massaal kwetsbaarheden in hardware én software. Hoe bescherm je jezelf t",
-    "datum": "2026-10-26T22:30:58+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-26-d2905b.m4a",
-    "duur_sec": 4,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Bitcoin zoekt ruimte",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Thursday, October 29, 2026 9:37:47 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Bitcoin zoekt ruimte\r\n\r\nDe koersen op de cryptomarkt daalden deze week verder naar 79.000 dollar voor bitcoin en 2300 dollar voor ether. Ee",
-    "datum": "2026-10-30T07:38:00+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-10-30-57b001.m4a",
-    "duur_sec": 4,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Vijf manieren om een whitepaper te vieren",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, November 2, 2026 1:30:24 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Vijf manieren om een whitepaper te vieren\r\n\r\nOp 31 oktober 2008 deelde Satoshi Nakamoto zijn whitepaper op een mailing list. Achttien jaar later",
-    "datum": "2026-11-02T23:30:37+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-02-830919.m4a",
-    "duur_sec": 5,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — AI-aandelen crashen, bitcoin relatief sterk",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 6, 2026 1:50:12 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: AI-aandelen crashen, bitcoin relatief sterk\r\n\r\nDonderdag kelderden AI-aandelen en trokken de brede aandelenindex én crypto mee naar beneden. ",
-    "datum": "2026-11-06T23:50:24+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-06-e28c24.m4a",
-    "duur_sec": 6,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Varoufakis heeft ontdekt voor welk probleem bitcoin de oplossing is",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, November 9, 2026 12:00:25 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Varoufakis heeft ontdekt voor welk probleem bitcoin de oplossing is\r\n\r\nDe bankrekening van Varoufakis’ beweging DiEM25 is zonder uitleg geblokk",
-    "datum": "2026-11-09T22:00:41+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-09-4cfd58.m4a",
-    "duur_sec": 6,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Een vierde capitulatie voor bitcoin?",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 13, 2026 10:24:08 AM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Een vierde capitulatie voor bitcoin?\r\n\r\nDe koers van bitcoin stond deze week stevig onder druk. Waar aandelenbeurzen gretig herstelden, dui",
-    "datum": "2026-11-13T22:47:57+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-13-7f4cf4.m4a",
-    "duur_sec": 5,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — ‘Dit komt nooit meer goed’",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, November 16, 2026 12:00:28 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: ‘Dit komt nooit meer goed’\r\n\r\nBitcoin daalt en het sentiment slaat om. Wat verklaart de onrust, welke verhalen gaan rond en hoe houd je als be",
-    "datum": "2026-11-16T21:00:40+10:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-16-b6147f.m4a",
-    "duur_sec": 4,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Agressieve Fed zet markten onder druk",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 20, 2026 3:23:31 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Agressieve Fed zet markten onder druk\r\n\r\nDe koers van bitcoin kelderde verder naar onder de 62.000 dollar. Maar andere markten zagen ook gro",
-    "datum": "2026-11-21T01:23:42+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-21-4380b1.m4a",
-    "duur_sec": 5,
-    "bron": "bitcoin-alpha"
-  },
-  {
-    "titel": "Bitcoin Alpha — Een lagere bodem voor bitcoin op 55k",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Sunday, November 22, 2026 3:35:51 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Een lagere bodem voor bitcoin op 55k\r\n\r\nDe koers van bitcoin daalde vannacht naar 55.000 dollar, het laagste punt sinds september 2024.\r\n ͏ ",
-    "datum": "2026-11-23T01:36:01+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-23-b6d10b.m4a",
+    "titel": "Bitcoin Alpha — Thanksgiving: in het oog van de storm",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 27, 2026 1:48:34 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Thanksgiving: in het oog van de storm\r\n\r\nDe koers van bitcoin schommelt net boven de 60.000 dollar. Een paar dagen rust tijdens een lang wee",
+    "datum": "2026-11-27T23:48:48+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-27-2416d4.m4a",
     "duur_sec": 6,
     "bron": "bitcoin-alpha"
   },
@@ -264,11 +24,91 @@
     "bron": "bitcoin-alpha"
   },
   {
-    "titel": "Bitcoin Alpha — Thanksgiving: in het oog van de storm",
-    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 27, 2026 1:48:34 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Thanksgiving: in het oog van de storm\r\n\r\nDe koers van bitcoin schommelt net boven de 60.000 dollar. Een paar dagen rust tijdens een lang wee",
-    "datum": "2026-11-27T23:48:48+11:00",
-    "bestand": "episodes/bitcoin-alpha-2026-11-27-2416d4.m4a",
+    "titel": "Bitcoin Alpha — Een lagere bodem voor bitcoin op 55k",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Sunday, November 22, 2026 3:35:51 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Een lagere bodem voor bitcoin op 55k\r\n\r\nDe koers van bitcoin daalde vannacht naar 55.000 dollar, het laagste punt sinds september 2024.\r\n ͏ ",
+    "datum": "2026-11-23T01:36:01+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-23-b6d10b.m4a",
     "duur_sec": 6,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — Agressieve Fed zet markten onder druk",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 20, 2026 3:23:31 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Agressieve Fed zet markten onder druk\r\n\r\nDe koers van bitcoin kelderde verder naar onder de 62.000 dollar. Maar andere markten zagen ook gro",
+    "datum": "2026-11-21T01:23:42+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-21-4380b1.m4a",
+    "duur_sec": 5,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — ‘Dit komt nooit meer goed’",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, November 16, 2026 12:00:28 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: ‘Dit komt nooit meer goed’\r\n\r\nBitcoin daalt en het sentiment slaat om. Wat verklaart de onrust, welke verhalen gaan rond en hoe houd je als be",
+    "datum": "2026-11-16T21:00:40+10:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-16-b6147f.m4a",
+    "duur_sec": 4,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — Een vierde capitulatie voor bitcoin?",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 13, 2026 10:24:08 AM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Een vierde capitulatie voor bitcoin?\r\n\r\nDe koers van bitcoin stond deze week stevig onder druk. Waar aandelenbeurzen gretig herstelden, dui",
+    "datum": "2026-11-13T22:47:57+10:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-13-7f4cf4.m4a",
+    "duur_sec": 5,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — Varoufakis heeft ontdekt voor welk probleem bitcoin de oplossing is",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, November 9, 2026 12:00:25 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Varoufakis heeft ontdekt voor welk probleem bitcoin de oplossing is\r\n\r\nDe bankrekening van Varoufakis’ beweging DiEM25 is zonder uitleg geblokk",
+    "datum": "2026-11-09T22:00:41+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-09-4cfd58.m4a",
+    "duur_sec": 6,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — AI-aandelen crashen, bitcoin relatief sterk",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, November 6, 2026 1:50:12 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: AI-aandelen crashen, bitcoin relatief sterk\r\n\r\nDonderdag kelderden AI-aandelen en trokken de brede aandelenindex én crypto mee naar beneden. ",
+    "datum": "2026-11-06T23:50:24+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-06-e28c24.m4a",
+    "duur_sec": 6,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — Vijf manieren om een whitepaper te vieren",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, November 2, 2026 1:30:24 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Vijf manieren om een whitepaper te vieren\r\n\r\nOp 31 oktober 2008 deelde Satoshi Nakamoto zijn whitepaper op een mailing list. Achttien jaar later",
+    "datum": "2026-11-02T23:30:37+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-11-02-830919.m4a",
+    "duur_sec": 5,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — Bitcoin zoekt ruimte",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Thursday, October 29, 2026 9:37:47 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Bitcoin zoekt ruimte\r\n\r\nDe koersen op de cryptomarkt daalden deze week verder naar 79.000 dollar voor bitcoin en 2300 dollar voor ether. Ee",
+    "datum": "2026-10-30T07:38:00+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-10-30-57b001.m4a",
+    "duur_sec": 4,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — Ons internet is stuk",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, October 26, 2026 12:30:48 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Ons internet is stuk\r\n\r\nHet internet ligt onder vuur. AI-agents vinden massaal kwetsbaarheden in hardware én software. Hoe bescherm je jezelf t",
+    "datum": "2026-10-26T22:30:58+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-10-26-d2905b.m4a",
+    "duur_sec": 4,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — Bitcoin naar 40.000 dollar in november?",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: Markets <alpha@mg.bitcoinalpha.nl>\r\nSent: Friday, October 23, 2026 1:10:00 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: Bitcoin naar 40.000 dollar in november?\r\n\r\nHet is net een zaagtand: omhoog en omlaag. In eerste instantie positief dat de koers weinig corrig",
+    "datum": "2026-10-23T22:10:10+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-10-23-4f5590.m4a",
+    "duur_sec": 6,
+    "bron": "bitcoin-alpha"
+  },
+  {
+    "titel": "Bitcoin Alpha — ‘Je eigen bank’ verdient soms een audit",
+    "beschrijving": "________________________________\r\nFrom: Bitcoin Alpha: News <alpha@mg.bitcoinalpha.nl>\r\nSent: Monday, October 19, 2026 12:00:38 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna\r\nTo: jasper@twelvestories.nl <jasper@twelvestories.nl>\r\nSubject: ‘Je eigen bank’ verdient soms een audit\r\n\r\nLedgers uitgerust met spionagechips maken opnieuw duidelijk dat ook hardware wallets risico's kennen",
+    "datum": "2026-10-19T21:00:53+11:00",
+    "bestand": "episodes/bitcoin-alpha-2026-10-19-a3b0de.m4a",
+    "duur_sec": 5,
     "bron": "bitcoin-alpha"
   }
 ]
