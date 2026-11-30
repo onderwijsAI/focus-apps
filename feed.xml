@@ -10,7 +10,31 @@
     <itunes:image href="https://onderwijsai.github.io/focus-apps/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 30 Nov 2026 14:43:02 +1100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:45:44 +1100</lastBuildDate>
+    <item>
+      <title>Bitcoin Alpha — Verder denken dan je kunt kijken</title>
+      <description>________________________________
+From: Bitcoin Alpha: News &lt;alpha@mg.bitcoinalpha.nl&gt;
+Sent: Monday, November 30, 2026 12:16:03 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna
+To: jasper@twelvestories.nl &lt;jasper@twelvestories.nl&gt;
+Subject: Verder denken dan je kunt kijken
+
+Hoe denk je op lange termijn als de toekomst steeds moeilijker te voorspellen is? De zwarte mesvis en Jeff</description>
+      <pubDate>Mon, 30 Nov 2026 22:16:17 +1100</pubDate>
+      <guid isPermaLink="false">episodes/bitcoin-alpha-2026-11-30-9ae285.m4a</guid>
+      <enclosure url="https://onderwijsai.github.io/focus-apps/episodes/bitcoin-alpha-2026-11-30-9ae285.m4a" length="43765" type="audio/x-m4a"/>
+      <itunes:duration>0:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Bitcoin Alpha — Verder denken dan je kunt kijken — bespreking</title>
+      <description>AI-gesprek over de editie 'Verder denken dan je kunt kijken'.</description>
+      <pubDate>Mon, 30 Nov 2026 22:16:17 +1100</pubDate>
+      <guid isPermaLink="false">episodes/bitcoin-alpha-2026-11-30-9ae285-bespreking.m4a</guid>
+      <enclosure url="https://onderwijsai.github.io/focus-apps/episodes/bitcoin-alpha-2026-11-30-9ae285-bespreking.m4a" length="18603103" type="audio/x-m4a"/>
+      <itunes:duration>25:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Focus Radio — 30 november</title>
       <description>Dagelijks nieuwsoverzicht (AI, onderwijs, wetenschap) van 30 november, gemaakt met NotebookLM.</description>
