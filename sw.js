@@ -1,4 +1,4 @@
-const CACHE_NAME = 'focus-dashboard-v8-20260831';
+const CACHE_NAME = 'focus-dashboard-v9-20261202';
 const STATIC_ASSETS = [
   './',
   './index.html',

@@ -1,8 +1,8 @@
 {
   "name": "Focus Dashboard",
   "short_name": "Focus",
-  "description": "Personal AI & Education dashboard - replace mindless browsing with valuable content",
-  "start_url": "/",
+  "description": "Davids Focus-app: Focus Radio, Mijn podcast en het AI- en onderwijsdashboard",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#0f0f0f",
   "theme_color": "#0f0f0f",
@@ -20,5 +20,7 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "id": "./",
+  "scope": "./"
 }

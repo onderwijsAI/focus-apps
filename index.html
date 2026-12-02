@@ -1191,7 +1191,7 @@ async function refreshContent() {
 function registerSW() {
   if ('serviceWorker' in navigator) {
     // Cache-busting: version with timestamp to force updates
-    var swVersion = 'v8-20260831';
+    var swVersion = 'v9-20261202';
     navigator.serviceWorker.register('sw.js?v=' + swVersion, { updateViaCache: 'none' }).then(function(reg) {
       // Force update check on every load
       reg.update();
