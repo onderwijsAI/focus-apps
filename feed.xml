@@ -10,7 +10,22 @@
     <itunes:image href="https://onderwijsai.github.io/focus-apps/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Tue, 01 Dec 2026 13:27:48 +1100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:59:24 +1100</lastBuildDate>
+    <item>
+      <title>Bitcoin Alpha — Bitcoin naar 50.000 dollar door zorgen over cryptografie</title>
+      <description>________________________________
+From: Bitcoin Alpha: Markets &lt;alpha@mg.bitcoinalpha.nl&gt;
+Sent: Friday, December 4, 2026 2:16:10 PM (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna
+To: jasper@twelvestories.nl &lt;jasper@twelvestories.nl&gt;
+Subject: Bitcoin naar 50.000 dollar door zorgen over cryptografie
+
+De koers van bitcoin kelderde gisteren van 59.000 dollar naar onder de 51.000 dol</description>
+      <pubDate>Sat, 05 Dec 2026 00:16:24 +1100</pubDate>
+      <guid isPermaLink="false">episodes/bitcoin-alpha-2026-12-05-672c73.m4a</guid>
+      <enclosure url="https://onderwijsai.github.io/focus-apps/episodes/bitcoin-alpha-2026-12-05-672c73.m4a" length="60161" type="audio/x-m4a"/>
+      <itunes:duration>0:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Thinking less, trusting more: GenAI's impacts on students' cognitive habits (Choudhuri e.a., 2026)</title>
       <description>Eén artikel, kritisch besproken. Bron: Choudhuri, R., Sanchez, A., Burnett, M., &amp; Sarma, A. (2026). Thinking less, trusting more: GenAI's impacts on students' cognitive habits [Preprint]. arXiv. https://arxiv.org/abs/2601.22430</description>
